@@ -1,0 +1,13 @@
+# Supabase project settings used by the CLI (npx supabase ...).
+project_id = "book-shelfcheck"
+
+# The app calls these functions with the shared family app key (x-shelfcheck-key header)
+# instead of a signed-in user, so the gateway's JWT check is turned off.
+[functions.read-list]
+verify_jwt = false
+
+[functions.grade-book]
+verify_jwt = false
+
+[functions.report-problem]
+verify_jwt = false
